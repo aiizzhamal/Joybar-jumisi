@@ -4,24 +4,29 @@
         <attribute name="name" value="san tabiw"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-16 03:20:05 "/>
+        <attribute name="saved" value="2026-12-18 03:33:32 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAyOjU3OjE0ICI7MjMyNA=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjIwOjA1ICI7MTsyNDIz"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjMyICI7MjsyNDMw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <declare name="jasirinsan, san" type="Integer" array="False" size=""/>
-            <assign variable="jasirinsan" expression="22"/>
+            <assign variable="jasirinsan" expression="100"/>
+            <output expression="&quot;Sandi tap!(1-100):&quot;" newline="True"/>
             <input variable="san"/>
-            <if expression="jasirinsan==san">
-                <then>
-                    <output expression="&quot;Duris taptin&quot;" newline="True"/>
-                </then>
-                <else>
-                    <output expression="&quot;Taba almadin,jasirinsan &amp; jasirinsan&quot;" newline="True"/>
-                </else>
-            </if>
+            <while expression="san!=jasirinsan">
+                <output expression="&quot;Ulkenrek san ayt!&quot;" newline="True"/>
+                <if expression="san &lt;jasirinsan">
+                    <then>
+                        <output expression="&quot;Sandi tap(1-100):&quot;" newline="True"/>
+                        <input variable="san"/>
+                    </then>
+                    <else/>
+                </if>
+            </while>
+            <output expression="&quot;Kishirek san ayt!&quot;" newline="True"/>
+            <output expression="&quot;Taptin!&quot;" newline="True"/>
         </body>
     </function>
 </flowgorithm>
